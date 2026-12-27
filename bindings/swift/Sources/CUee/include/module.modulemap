@@ -1,0 +1,4 @@
+module CUee {
+    header "uee_bridge.h"
+    export *
+}

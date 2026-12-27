@@ -1,0 +1,13 @@
+{
+  "name": "@uee/cordova-sdk",
+  "version": "0.1.0",
+  "description": "Cordova / Capacitor host SDK for the Miyuna Universal Extension Engine (UEE).",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "license": "MIT"
+}

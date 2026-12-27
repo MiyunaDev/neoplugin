@@ -1,0 +1,16 @@
+{
+  "name": "@uee/node-sdk",
+  "version": "0.1.0",
+  "description": "Node.js / Bun host SDK for the Miyuna Universal Extension Engine (UEE).",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "test": "bun test"
+  },
+  "license": "MIT"
+}

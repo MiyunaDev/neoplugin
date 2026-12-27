@@ -1,0 +1,20 @@
+{
+  "name": "@uee/sdk",
+  "version": "0.1.0",
+  "description": "Official TypeScript SDK and testing utilities for the Miyuna Universal Extension Engine (UEE).",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    },
+    "./testing": {
+      "types": "./src/testing.ts",
+      "default": "./src/testing.ts"
+    }
+  },
+  "scripts": {
+    "test": "bun test"
+  },
+  "license": "MIT"
+}
