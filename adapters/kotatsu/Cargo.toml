@@ -1,6 +1,6 @@
 [package]
 name = "uee-adapter-kotatsu"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2021"
 license = "MIT"
 description = "Phase 6 Kotatsu shared-JAR JVM EcosystemAdapter for UEE"

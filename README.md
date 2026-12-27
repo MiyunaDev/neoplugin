@@ -1,6 +1,6 @@
-# Universal Extension Engine (UEE)
+# neoplugin (`v1.0.0`) — Universal Extension Engine (UEE)
 
-Mesin ekstensi universal lintas platform berbasis **Rust** yang berdiri sendiri (*standalone*), mendukung plugin native (`.mpk` QuickJS / WebAssembly / Theme) serta 8 ekosistem ekstensi media melalui satu kontrak API terpadu (`source.media`).
+**neoplugin** adalah mesin ekstensi universal lintas platform berbasis **Rust** yang berdiri sendiri (*standalone*), mendukung plugin native (`.mpk` QuickJS / WebAssembly / Theme) serta 8 ekosistem ekstensi media melalui satu kontrak API terpadu (`source.media`).
 
 ---
 
@@ -8,7 +8,7 @@ Mesin ekstensi universal lintas platform berbasis **Rust** yang berdiri sendiri 
 
 | Kebutuhan / Stack Anda | Mode yang Dipakai | Mulai Dari Sini |
 |---|---|---|
-| **Desktop / Backend** (Electron, Tauri, Node.js, Bun) | **Mode 2B — Standalone Sidecar** (`uee-daemon` + REST/WS `/api/v1/*`) | [Panduan Node / Desktop](docs/integration-guide.md#a-desktop--backend-js-electron-tauri-nodejs-bun) & [`sdks/node`](sdks/node/src/index.ts) |
+| **Desktop / Backend** (Electron, Tauri, Node.js, Bun) | **Mode 2B — Standalone Sidecar** (`neoplugin-daemon` + REST/WS `/api/v1/*`) | [Panduan Node / Desktop](docs/integration-guide.md#a-desktop--backend-js-electron-tauri-nodejs-bun) & [`sdks/node`](sdks/node/src/index.ts) |
 | **Flutter** (Android, iOS, Windows, macOS, Linux) | **Mode 2A — Embedded FFI** (`uee-api-ffi` + `dart:ffi`) atau **2B** di Desktop | [Panduan Flutter](docs/integration-guide.md#b-flutter-android-ios-windows-macos-linux) & [`sdks/flutter`](sdks/flutter/lib/uee_flutter_bridge.dart) |
 | **Android Native** (Kotlin / Java) | **Mode 2A — Embedded FFI** (JNA `libuee_api_ffi.so`) | [Panduan Android Kotlin](docs/integration-guide.md#c-android-native-kotlin) & [`bindings/kotlin`](bindings/kotlin/UeeEngine.kt) |
 | **iOS & macOS Native** (Swift) | **Mode 2A — Embedded FFI** (`libuee_api_ffi.a` + SwiftPM) | [Panduan Swift](docs/integration-guide.md#d-ios--macos-native-swift) & [`bindings/swift`](bindings/swift/Package.swift) |
@@ -17,7 +17,7 @@ Mesin ekstensi universal lintas platform berbasis **Rust** yang berdiri sendiri 
 | **Membuat Ekstensi / Plugin Baru** (`.mpk`) | JS / TypeScript / WASM | [`templates/`](templates/) & [`sdks/typescript`](sdks/typescript/src/index.ts) |
 
 > **Ringkasnya:**
-> - Gunakan **Mode 2B (`uee-daemon`)** jika ingin menjalankan sidecar lokal dengan endpoint REST/WebSocket `/api/v1/*` + Bearer auth.
+> - Gunakan **Mode 2B (`neoplugin-daemon`)** jika ingin menjalankan sidecar lokal dengan endpoint REST/WebSocket `/api/v1/*` + Bearer auth.
 > - Gunakan **Mode 2A (`uee-api-ffi`)** jika ingin menanamkan mesin langsung ke proses aplikasi melalui C ABI ([`bindings/c/uee.h`](bindings/c/uee.h)). Kedua mode sudah mengekspos `AdapterRegistry` (8 ekosistem) dan siklus `.mpk`.
 
 ---
@@ -41,7 +41,7 @@ Mesin ekstensi universal lintas platform berbasis **Rust** yang berdiri sendiri 
 
 Anda tidak perlu mengompilasi secara manual untuk distribusi:
 
-- **CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)):** Menjalankan `cargo test --workspace`, pengujian SDK JS/TS (`bun test`), serta mem-build artefak `uee-daemon`, `uee-cli`, dan `uee-api-ffi` (+ `bindings/c/uee.h`) untuk Linux, Windows, dan macOS pada setiap push/PR.
+- **CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)):** Menjalankan `cargo test --workspace`, pengujian SDK JS/TS (`bun test`), serta mem-build artefak `neoplugin-daemon`, `neoplugin`, dan `uee-api-ffi` (+ `bindings/c/uee.h`) untuk Linux, Windows, dan macOS pada setiap push/PR.
 - **Release ([`.github/workflows/release.yml`](.github/workflows/release.yml)):** Memaketkan arsip rilis lintas platform secara otomatis saat tag `v*` di-push (atau via *workflow_dispatch*).
 
 Untuk build lokal selama pengembangan:

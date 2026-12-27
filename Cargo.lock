@@ -3473,7 +3473,7 @@ checksum = "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20"
 
 [[package]]
 name = "uee-adapter-aidoku"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
@@ -3502,7 +3502,7 @@ dependencies = [
 
 [[package]]
 name = "uee-adapter-aniyomi"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "flate2",
@@ -3527,7 +3527,7 @@ dependencies = [
 
 [[package]]
 name = "uee-adapter-api"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "serde",
@@ -3540,7 +3540,7 @@ dependencies = [
 
 [[package]]
 name = "uee-adapter-kotatsu"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "hex",
@@ -3564,7 +3564,7 @@ dependencies = [
 
 [[package]]
 name = "uee-adapter-legado"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "axum",
@@ -3587,7 +3587,7 @@ dependencies = [
 
 [[package]]
 name = "uee-adapter-lnreader"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "axum",
@@ -3611,7 +3611,7 @@ dependencies = [
 
 [[package]]
 name = "uee-adapter-mangayomi"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "axum",
@@ -3635,7 +3635,7 @@ dependencies = [
 
 [[package]]
 name = "uee-adapter-shosetsu"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "axum",
@@ -3659,7 +3659,7 @@ dependencies = [
 
 [[package]]
 name = "uee-adapter-sora"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "axum",
@@ -3683,7 +3683,7 @@ dependencies = [
 
 [[package]]
 name = "uee-api-ffi"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "base64 0.22.1",
  "serde_json",
@@ -3717,7 +3717,7 @@ dependencies = [
 
 [[package]]
 name = "uee-api-http"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "axum",
  "base64 0.22.1",
@@ -3757,7 +3757,7 @@ dependencies = [
 
 [[package]]
 name = "uee-auth"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
@@ -3777,7 +3777,7 @@ dependencies = [
 
 [[package]]
 name = "uee-broker"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "serde",
@@ -3795,7 +3795,7 @@ dependencies = [
 
 [[package]]
 name = "uee-cap-connector"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "serde",
@@ -3807,7 +3807,7 @@ dependencies = [
 
 [[package]]
 name = "uee-cap-source"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "serde",
@@ -3820,7 +3820,7 @@ dependencies = [
 
 [[package]]
 name = "uee-cap-theme"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "serde",
@@ -3837,7 +3837,7 @@ dependencies = [
 
 [[package]]
 name = "uee-cli"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "base64 0.22.1",
  "clap",
@@ -3853,7 +3853,7 @@ dependencies = [
 
 [[package]]
 name = "uee-config"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "serde",
@@ -3865,7 +3865,7 @@ dependencies = [
 
 [[package]]
 name = "uee-conformance-tests"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "reqwest",
  "serde",
@@ -3898,7 +3898,7 @@ dependencies = [
 
 [[package]]
 name = "uee-core"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "hex",
@@ -3912,7 +3912,7 @@ dependencies = [
 
 [[package]]
 name = "uee-daemon"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "axum",
  "tokio",
@@ -3921,7 +3921,7 @@ dependencies = [
 
 [[package]]
 name = "uee-integration-tests"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "axum",
  "reqwest",
@@ -3946,7 +3946,7 @@ dependencies = [
 
 [[package]]
 name = "uee-network"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
@@ -3966,7 +3966,7 @@ dependencies = [
 
 [[package]]
 name = "uee-package-manager"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "ed25519-dalek",
  "hex",
@@ -3981,7 +3981,7 @@ dependencies = [
 
 [[package]]
 name = "uee-permissions"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -3990,7 +3990,7 @@ dependencies = [
 
 [[package]]
 name = "uee-repository-manager"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "base64 0.22.1",
@@ -4011,7 +4011,7 @@ dependencies = [
 
 [[package]]
 name = "uee-rule-engine"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "regex",
  "scraper",
@@ -4023,7 +4023,7 @@ dependencies = [
 
 [[package]]
 name = "uee-runtime-jvm"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "serde",
@@ -4041,7 +4041,7 @@ dependencies = [
 
 [[package]]
 name = "uee-runtime-lua"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "mlua",
@@ -4060,7 +4060,7 @@ dependencies = [
 
 [[package]]
 name = "uee-runtime-manager"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "serde",
@@ -4074,7 +4074,7 @@ dependencies = [
 
 [[package]]
 name = "uee-runtime-quickjs"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "rquickjs",
@@ -4093,7 +4093,7 @@ dependencies = [
 
 [[package]]
 name = "uee-runtime-wasm"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "serde_json",
@@ -4110,7 +4110,7 @@ dependencies = [
 
 [[package]]
 name = "uee-security-tests"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "axum",
  "ed25519-dalek",
@@ -4137,7 +4137,7 @@ dependencies = [
 
 [[package]]
 name = "uee-storage"
-version = "0.1.0"
+version = "1.0.0"
 dependencies = [
  "async-trait",
  "hex",

@@ -1,6 +1,6 @@
 name: uee_flutter_bridge
 description: Flutter host SDK bridge for the Miyuna Universal Extension Engine (UEE).
-version: 0.1.0
+version: 1.0.0
 
 environment:
   sdk: ">=3.0.0 <4.0.0"

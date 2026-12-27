@@ -46,11 +46,11 @@ jobs:
       matrix:
         include:
           - os: ubuntu-latest
-            artifact_name: uee-linux-x86_64
+            artifact_name: neoplugin-linux-x86_64
           - os: windows-latest
-            artifact_name: uee-windows-x86_64
+            artifact_name: neoplugin-windows-x86_64
           - os: macos-latest
-            artifact_name: uee-macos-universal
+            artifact_name: neoplugin-macos-universal
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
@@ -62,7 +62,7 @@ jobs:
         run: |
           mkdir -p dist/include
           cp bindings/c/uee.h dist/include/
-          for bin in uee-daemon uee-cli uee-daemon.exe uee-cli.exe; do
+          for bin in neoplugin-daemon neoplugin neoplugin-daemon.exe neoplugin.exe; do
             if [ -f "target/release/$bin" ]; then cp "target/release/$bin" dist/; fi
           done
           for lib in libuee_api_ffi.so libuee_api_ffi.dylib libuee_api_ffi.a uee_api_ffi.dll uee_api_ffi.dll.lib; do

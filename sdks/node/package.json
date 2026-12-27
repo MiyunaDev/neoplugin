@@ -1,6 +1,6 @@
 {
-  "name": "@uee/node-sdk",
-  "version": "0.1.0",
+  "name": "@neoplugin/node-sdk",
+  "version": "1.0.0",
   "description": "Node.js / Bun host SDK for the Miyuna Universal Extension Engine (UEE).",
   "type": "module",
   "exports": {

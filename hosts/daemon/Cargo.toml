@@ -4,6 +4,10 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 
+[[bin]]
+name = "neoplugin-daemon"
+path = "src/main.rs"
+
 [dependencies]
 axum.workspace = true
 tokio.workspace = true

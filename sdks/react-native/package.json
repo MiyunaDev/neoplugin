@@ -1,6 +1,6 @@
 {
-  "name": "@uee/react-native-sdk",
-  "version": "0.1.0",
+  "name": "@neoplugin/react-native-sdk",
+  "version": "1.0.0",
   "description": "React Native host SDK for the Miyuna Universal Extension Engine (UEE).",
   "type": "module",
   "exports": {
