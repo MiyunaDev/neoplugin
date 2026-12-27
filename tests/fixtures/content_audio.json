@@ -1,0 +1,12 @@
+{
+  "type": "audio",
+  "tracks": [
+    {
+      "id": "track-001",
+      "url": "https://fixtures.miyunadev.local/audio/ch-001.mp3",
+      "title": "Chapter 1 Narration",
+      "language": "en",
+      "format": "mp3"
+    }
+  ]
+}

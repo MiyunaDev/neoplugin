@@ -1,0 +1,16 @@
+{
+  "type": "pages",
+  "pages": [
+    {
+      "index": 0,
+      "url": "https://fixtures.miyunadev.local/pages/ch-001/001.webp",
+      "headers": {
+        "Referer": "https://fixtures.miyunadev.local/"
+      }
+    },
+    {
+      "index": 1,
+      "url": "https://fixtures.miyunadev.local/pages/ch-001/002.webp"
+    }
+  ]
+}

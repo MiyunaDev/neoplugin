@@ -1,0 +1,28 @@
+[package]
+name = "uee-security-tests"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dev-dependencies]
+axum.workspace = true
+ed25519-dalek.workspace = true
+futures-util = "0.3"
+hex.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tempfile.workspace = true
+tokio.workspace = true
+tokio-tungstenite = "0.24"
+uee-api-ffi = { path = "../../crates/api-ffi" }
+uee-api-http.workspace = true
+uee-broker.workspace = true
+uee-core.workspace = true
+uee-network.workspace = true
+uee-package-manager.workspace = true
+uee-permissions.workspace = true
+uee-runtime-manager.workspace = true
+uee-runtime-quickjs.workspace = true
+uee-runtime-wasm.workspace = true
+uee-storage.workspace = true
+zip.workspace = true

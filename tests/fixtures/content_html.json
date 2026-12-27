@@ -1,0 +1,5 @@
+{
+  "type": "html",
+  "html": "<article><h1>Chapter 1</h1><p>Sanitized HTML fixture content.</p></article>",
+  "baseUrl": "https://fixtures.miyunadev.local/"
+}

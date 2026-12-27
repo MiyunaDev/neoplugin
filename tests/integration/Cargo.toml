@@ -1,0 +1,26 @@
+[package]
+name = "uee-integration-tests"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dev-dependencies]
+axum.workspace = true
+reqwest.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+tokio.workspace = true
+uee-core.workspace = true
+uee-permissions.workspace = true
+uee-package-manager.workspace = true
+uee-repository-manager.workspace = true
+uee-storage.workspace = true
+uee-network.workspace = true
+uee-broker.workspace = true
+uee-runtime-manager.workspace = true
+uee-runtime-quickjs.workspace = true
+uee-cap-theme.workspace = true
+uee-cap-source.workspace = true
+uee-cap-connector.workspace = true
+uee-api-http.workspace = true
+zip.workspace = true

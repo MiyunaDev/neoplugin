@@ -1,0 +1,33 @@
+{
+  "$schema": "https://specs.miyunadev.org/schemas/v1/plugin.schema.json",
+  "id": "org.miyunadev.golden-source",
+  "name": "Golden Reference Source",
+  "version": "1.2.0",
+  "apiVersion": "1.0.0",
+  "description": "Golden fixture manifest for ADR-014 conformance testing.",
+  "author": {
+    "name": "Miyuna QA Team",
+    "url": "https://miyunadev.org"
+  },
+  "license": "MIT",
+  "engines": {
+    "miyuna": ">=1.0.0 <2.0.0",
+    "runtime": ["quickjs"],
+    "deployment": ["embedded-ffi", "standalone-daemon"]
+  },
+  "artifact": {
+    "type": "quickjs-module",
+    "entry": "dist/source.js"
+  },
+  "contributions": [
+    {
+      "type": "source-provider",
+      "id": "golden-source",
+      "title": "Golden Reference Source"
+    }
+  ],
+  "capabilities": [
+    { "name": "source.media" },
+    { "name": "network.fetch", "domains": ["fixtures.miyunadev.local"] }
+  ]
+}

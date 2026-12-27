@@ -1,0 +1,36 @@
+[package]
+name = "uee-conformance-tests"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+uuid = { version = "1.10", features = ["v4"] }
+
+[dev-dependencies]
+uee-core = { path = "../../crates/core" }
+tokio = { version = "1.40", features = ["full"] }
+tempfile = "3.13"
+uee-cap-source = { path = "../../crates/cap-source" }
+uee-auth = { path = "../../crates/auth" }
+uee-broker = { path = "../../crates/broker" }
+uee-permissions = { path = "../../crates/permissions" }
+uee-runtime-manager = { path = "../../crates/runtime-manager" }
+uee-runtime-quickjs = { path = "../../crates/runtime-quickjs" }
+uee-runtime-wasm = { path = "../../crates/runtime-wasm" }
+uee-storage = { path = "../../crates/storage" }
+uee-network = { path = "../../crates/network" }
+uee-adapter-api = { path = "../../crates/adapter-api" }
+uee-runtime-lua = { path = "../../crates/runtime-lua" }
+uee-runtime-jvm = { path = "../../crates/runtime-jvm" }
+uee-adapter-aidoku = { path = "../../adapters/aidoku" }
+uee-adapter-aniyomi = { path = "../../adapters/aniyomi" }
+uee-adapter-kotatsu = { path = "../../adapters/kotatsu" }
+uee-adapter-legado = { path = "../../adapters/legado" }
+uee-adapter-lnreader = { path = "../../adapters/lnreader" }
+uee-adapter-mangayomi = { path = "../../adapters/mangayomi" }
+uee-adapter-shosetsu = { path = "../../adapters/shosetsu" }
+uee-adapter-sora = { path = "../../adapters/sora" }
+reqwest = { workspace = true }

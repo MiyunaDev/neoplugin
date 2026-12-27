@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": "media-001",
+      "sourceId": "golden-source",
+      "title": "Golden Chronicles",
+      "alternativeTitles": ["Chronicles of Gold"],
+      "cover": "https://fixtures.miyunadev.local/covers/media-001.jpg",
+      "description": "A deterministic fixture manga entry.",
+      "mediaType": "manga",
+      "url": "https://fixtures.miyunadev.local/manga/media-001",
+      "status": "ongoing",
+      "genres": ["Action", "Adventure"],
+      "authors": ["A. Author"]
+    }
+  ],
+  "hasNextPage": false,
+  "page": 1
+}

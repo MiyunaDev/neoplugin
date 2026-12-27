@@ -1,0 +1,12 @@
+{
+  "jsonrpc": "2.0",
+  "id": "req-err-001",
+  "error": {
+    "code": -32001,
+    "message": "Permission denied: capability 'network.fetch' not granted for domain 'evil.example'",
+    "data": {
+      "capability": "network.fetch",
+      "retryable": false
+    }
+  }
+}

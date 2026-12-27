@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ch-001",
+    "mediaId": "media-001",
+    "sourceId": "golden-source",
+    "title": "Chapter 1: Awakening",
+    "number": 1.0,
+    "volume": 1,
+    "language": "en",
+    "url": "https://fixtures.miyunadev.local/manga/media-001/ch-1",
+    "publishedAt": "2024-01-15T00:00:00Z",
+    "scanlator": "Official"
+  },
+  {
+    "id": "ch-002",
+    "mediaId": "media-001",
+    "sourceId": "golden-source",
+    "title": "Chapter 2: Journey",
+    "number": 2.0,
+    "volume": 1,
+    "language": "en",
+    "url": "https://fixtures.miyunadev.local/manga/media-001/ch-2",
+    "publishedAt": "2024-01-22T00:00:00Z",
+    "scanlator": "Official"
+  }
+]
