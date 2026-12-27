@@ -1,0 +1,108 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/permissions",
+    "crates/package-manager",
+    "crates/repository-manager",
+    "crates/storage",
+    "crates/network",
+    "crates/broker",
+    "crates/runtime-manager",
+    "crates/runtime-quickjs",
+    "crates/runtime-wasm",
+    "crates/runtime-jvm",
+    "crates/runtime-lua",
+    "crates/rule-engine",
+    "crates/cap-theme",
+    "crates/cap-source",
+    "crates/cap-connector",
+    "crates/api-http",
+    "crates/api-ffi",
+    "crates/adapter-api",
+    "crates/auth",
+    "crates/config",
+    "hosts/daemon",
+    "hosts/cli",
+    "tests/integration",
+    "tests/security",
+    "tests/conformance",
+    "adapters/lnreader",
+    "adapters/legado",
+    "adapters/aidoku",
+    "adapters/sora",
+    "adapters/mangayomi",
+    "adapters/shosetsu",
+    "adapters/aniyomi",
+    "adapters/kotatsu",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tokio = { version = "1.40", features = ["full"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+async-trait = "0.1"
+tracing = "0.1"
+semver = "1.0"
+regex = "1.11"
+sha2 = "0.10"
+hex = "0.4"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+ed25519-dalek = "2.1"
+sqlx = { version = "0.8", features = ["runtime-tokio", "sqlite"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "cookies"] }
+url = "2.5"
+uuid = { version = "1.10", features = ["v4"] }
+tempfile = "3.13"
+rquickjs = "0.9"
+wasmtime = "30"
+axum = { version = "0.7", features = ["ws"] }
+tower-http = { version = "0.6", features = ["cors"] }
+clap = { version = "4.5", features = ["derive"] }
+base64 = "0.22"
+
+uee-core = { path = "crates/core" }
+uee-permissions = { path = "crates/permissions" }
+uee-package-manager = { path = "crates/package-manager" }
+uee-repository-manager = { path = "crates/repository-manager" }
+uee-storage = { path = "crates/storage" }
+uee-network = { path = "crates/network" }
+uee-broker = { path = "crates/broker" }
+uee-runtime-manager = { path = "crates/runtime-manager" }
+uee-runtime-quickjs = { path = "crates/runtime-quickjs" }
+uee-runtime-wasm = { path = "crates/runtime-wasm" }
+uee-cap-theme = { path = "crates/cap-theme" }
+uee-cap-source = { path = "crates/cap-source" }
+uee-cap-connector = { path = "crates/cap-connector" }
+uee-api-http = { path = "crates/api-http" }
+uee-adapter-api = { path = "crates/adapter-api" }
+uee-adapter-lnreader = { path = "adapters/lnreader" }
+uee-auth = { path = "crates/auth" }
+uee-config = { path = "crates/config" }
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false
+
+[profile.release-minimal]
+inherits = "release"
+opt-level = "z"
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+
+[profile.release-debug]
+inherits = "release"
+debug = true
+strip = "none"

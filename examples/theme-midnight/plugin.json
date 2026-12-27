@@ -1,0 +1,28 @@
+{
+  "$schema": "https://specs.miyunadev.org/schemas/v1/plugin.schema.json",
+  "id": "org.miyunadev.theme-midnight",
+  "name": "Midnight Theme Pack",
+  "version": "1.0.0",
+  "description": "Custom dark theme token bundle for Miyuna UEE.",
+  "author": { "name": "Miyuna Team" },
+  "license": "MIT",
+  "engines": {
+    "miyuna": ">=1.0.0 <2.0.0",
+    "runtime": ["declarative"],
+    "deployment": ["sandboxed-client", "embedded-ffi", "standalone-daemon"]
+  },
+  "artifact": {
+    "type": "theme-bundle",
+    "entry": "tokens.json"
+  },
+  "contributions": [
+    {
+      "type": "theme",
+      "id": "midnight-dark",
+      "title": "Midnight Dark"
+    }
+  ],
+  "capabilities": [
+    { "name": "theme.tokens" }
+  ]
+}

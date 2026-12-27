@@ -1,0 +1,29 @@
+{
+  "$schema": "https://specs.miyunadev.org/schemas/v1/plugin.schema.json",
+  "id": "org.miyunadev.sample-source",
+  "name": "Sample Media Source",
+  "version": "1.0.0",
+  "description": "Reference QuickJS source-provider implementing Unified Source API.",
+  "author": { "name": "Miyuna Team" },
+  "license": "MIT",
+  "engines": {
+    "miyuna": ">=1.0.0 <2.0.0",
+    "runtime": ["quickjs"],
+    "deployment": ["embedded-ffi", "standalone-daemon"]
+  },
+  "artifact": {
+    "type": "quickjs-module",
+    "entry": "dist/source.js"
+  },
+  "contributions": [
+    {
+      "type": "source-provider",
+      "id": "sample-source",
+      "title": "Sample Source"
+    }
+  ],
+  "capabilities": [
+    { "name": "source.media" },
+    { "name": "network.fetch", "domains": ["api.example.com"] }
+  ]
+}

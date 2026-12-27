@@ -1,0 +1,10 @@
+[package]
+name = "uee-daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+axum.workspace = true
+tokio.workspace = true
+uee-api-http.workspace = true

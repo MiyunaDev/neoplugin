@@ -1,0 +1,29 @@
+{
+  "$schema": "https://specs.miyunadev.org/schemas/v1/plugin.schema.json",
+  "id": "org.miyunadev.connector-worker",
+  "name": "Sample Connector Worker",
+  "version": "1.0.0",
+  "description": "Headless QuickJS background worker using storage.local and network.fetch.",
+  "author": { "name": "Miyuna Team" },
+  "license": "MIT",
+  "engines": {
+    "miyuna": ">=1.0.0 <2.0.0",
+    "runtime": ["quickjs"],
+    "deployment": ["embedded-ffi", "standalone-daemon"]
+  },
+  "artifact": {
+    "type": "quickjs-module",
+    "entry": "dist/worker.js"
+  },
+  "contributions": [
+    {
+      "type": "background-worker",
+      "id": "sync-worker",
+      "title": "Background Sync Worker"
+    }
+  ],
+  "capabilities": [
+    { "name": "storage.local", "quota": "5MB" },
+    { "name": "network.fetch", "domains": ["api.example.com"] }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "example-ts-source",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build src/source.ts --outfile dist/source.js --target browser",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@uee/sdk": "^0.1.0"
+  },
+  "devDependencies": {
+    "@uee/testing": "^0.1.0"
+  }
+}

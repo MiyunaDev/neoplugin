@@ -1,0 +1,20 @@
+[package]
+name = "uee-cap-theme"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uee-core.workspace = true
+uee-permissions.workspace = true
+uee-broker.workspace = true
+uee-runtime-manager.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+tokio.workspace = true
+uee-network.workspace = true
+uee-storage.workspace = true

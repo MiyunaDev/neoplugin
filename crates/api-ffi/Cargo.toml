@@ -1,0 +1,45 @@
+[package]
+name = "uee-api-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[features]
+default = ["store-compliant"]
+# Play Store / App Store compliant profile: QuickJS + Theme + Declarative only, no dynamic binary download.
+store-compliant = []
+
+[dependencies]
+base64.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+uee-adapter-api.workspace = true
+uee-adapter-lnreader.workspace = true
+uee-adapter-legado = { path = "../../adapters/legado" }
+uee-adapter-aidoku = { path = "../../adapters/aidoku" }
+uee-adapter-sora = { path = "../../adapters/sora" }
+uee-adapter-mangayomi = { path = "../../adapters/mangayomi" }
+uee-adapter-shosetsu = { path = "../../adapters/shosetsu" }
+uee-adapter-aniyomi = { path = "../../adapters/aniyomi" }
+uee-adapter-kotatsu = { path = "../../adapters/kotatsu" }
+uee-core.workspace = true
+uee-auth.workspace = true
+uee-config.workspace = true
+uee-permissions.workspace = true
+uee-package-manager.workspace = true
+uee-repository-manager.workspace = true
+uee-storage.workspace = true
+uee-network.workspace = true
+uee-broker.workspace = true
+uee-runtime-manager.workspace = true
+uee-runtime-quickjs.workspace = true
+uee-runtime-wasm.workspace = true
+uee-cap-theme.workspace = true
+uee-cap-source.workspace = true
+uee-cap-connector.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

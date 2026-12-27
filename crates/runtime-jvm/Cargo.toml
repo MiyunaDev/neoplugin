@@ -1,0 +1,22 @@
+[package]
+name = "uee-runtime-jvm"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "JVM sidecar runtime for the Universal Extension Engine"
+
+[dependencies]
+async-trait = "0.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tokio = { version = "1.40", features = ["full"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+tracing = "0.1"
+uee-broker = { path = "../broker" }
+uee-core = { path = "../core" }
+uee-runtime-manager = { path = "../runtime-manager" }
+
+[dev-dependencies]
+tempfile = "3.13"
+uee-permissions = { path = "../permissions" }

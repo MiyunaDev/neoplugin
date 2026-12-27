@@ -1,0 +1,26 @@
+{
+  "$schema": "https://specs.miyunadev.org/schemas/v1/plugin.schema.json",
+  "id": "org.example.wasm-basic",
+  "name": "Example WASM Extension",
+  "version": "0.1.0",
+  "apiVersion": "1.0.0",
+  "description": "Minimal Wasmtime extension template.",
+  "license": "MIT",
+  "engines": {
+    "miyuna": ">=1.0.0 <2.0.0",
+    "runtime": ["wasmtime"],
+    "deployment": ["embedded-ffi", "standalone-daemon"]
+  },
+  "artifact": {
+    "type": "wasm-module",
+    "entry": "dist/module.wasm"
+  },
+  "contributions": [
+    {
+      "type": "command-handler",
+      "id": "wasm-double",
+      "title": "WASM Double Command"
+    }
+  ],
+  "capabilities": []
+}
