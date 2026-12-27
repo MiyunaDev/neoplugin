@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  test-rust:
+    name: Rust Tests (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Run workspace tests
+        run: cargo test --workspace --no-fail-fast
+
+  test-sdks:
+    name: JS/TS SDK Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - name: Test Node SDK
+        working-directory: sdks/node
+        run: bun test
+      - name: Test TypeScript SDK
+        working-directory: sdks/typescript
+        run: bun test
+
+  build-artifacts:
+    name: Build Binaries & FFI (${{ matrix.os }})
+    needs: [test-rust]
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            artifact_name: uee-linux-x86_64
+          - os: windows-latest
+            artifact_name: uee-windows-x86_64
+          - os: macos-latest
+            artifact_name: uee-macos-universal
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Build daemon, cli, and api-ffi
+        run: cargo build --release -p uee-daemon -p uee-cli -p uee-api-ffi
+      - name: Stage artifacts
+        shell: bash
+        run: |
+          mkdir -p dist/include
+          cp bindings/c/uee.h dist/include/
+          for bin in uee-daemon uee-cli uee-daemon.exe uee-cli.exe; do
+            if [ -f "target/release/$bin" ]; then cp "target/release/$bin" dist/; fi
+          done
+          for lib in libuee_api_ffi.so libuee_api_ffi.dylib libuee_api_ffi.a uee_api_ffi.dll uee_api_ffi.dll.lib; do
+            if [ -f "target/release/$lib" ]; then cp "target/release/$lib" dist/; fi
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact_name }}
+          path: dist/
