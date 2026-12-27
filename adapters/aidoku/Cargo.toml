@@ -1,0 +1,34 @@
+[package]
+name = "uee-adapter-aidoku"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Phase 4 Aidoku (.aix) WASM EcosystemAdapter for UEE"
+
+[dependencies]
+uee-core = { path = "../../crates/core" }
+uee-adapter-api = { path = "../../crates/adapter-api" }
+uee-cap-source = { path = "../../crates/cap-source" }
+uee-broker = { path = "../../crates/broker" }
+uee-permissions = { path = "../../crates/permissions" }
+uee-storage = { path = "../../crates/storage" }
+uee-network = { path = "../../crates/network" }
+uee-runtime-manager = { path = "../../crates/runtime-manager" }
+uee-runtime-wasm = { path = "../../crates/runtime-wasm" }
+
+wasmtime = "30"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+postcard = { version = "1.0", features = ["alloc"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+reqwest.workspace = true
+scraper = "0.22"
+async-trait = "0.1"
+tokio = { version = "1.40", features = ["full"] }
+thiserror = "2.0"
+sha2 = "0.10"
+hex = "0.4"
+base64 = "0.22"
+
+[dev-dependencies]
+tempfile = "3.13"

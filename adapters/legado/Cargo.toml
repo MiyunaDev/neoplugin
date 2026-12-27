@@ -1,0 +1,28 @@
+[package]
+name = "uee-adapter-legado"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Phase 4 Legado Rule-Engine EcosystemAdapter for UEE"
+
+[dependencies]
+uee-core = { path = "../../crates/core" }
+uee-adapter-api = { path = "../../crates/adapter-api" }
+uee-cap-source = { path = "../../crates/cap-source" }
+uee-rule-engine = { path = "../../crates/rule-engine" }
+uee-broker = { path = "../../crates/broker" }
+uee-network = { path = "../../crates/network" }
+uee-permissions = { path = "../../crates/permissions" }
+uee-storage = { path = "../../crates/storage" }
+
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+async-trait = "0.1"
+tokio = { version = "1.40", features = ["full"] }
+thiserror = "2.0"
+sha2 = "0.10"
+hex = "0.4"
+
+[dev-dependencies]
+axum = "0.7"
+tempfile = "3.13"
